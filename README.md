@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1092-shortest-common-supersequence](https://github.com/crimsonredflame/DSA/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/crimsonredflame/DSA/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/crimsonredflame/DSA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1844-replace-all-digits-with-characters](https://github.com/crimsonredflame/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/crimsonredflame/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Backtracking
 |  |
