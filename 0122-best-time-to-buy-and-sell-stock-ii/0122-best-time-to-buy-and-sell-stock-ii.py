@@ -6,7 +6,7 @@ class Solution(object):
         """
         sub = prices[0]
         profit = 0
-        for i in prices[1:] :
+        for i in prices :
             if i-sub > 0 :
                 profit += (i-sub)
             sub = i   
