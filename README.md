@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/crimsonredflame/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1331-rank-transform-of-an-array](https://github.com/crimsonredflame/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/crimsonredflame/DSA/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/crimsonredflame/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/crimsonredflame/DSA/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/crimsonredflame/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/crimsonredflame/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/crimsonredflame/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/crimsonredflame/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/crimsonredflame/DSA/tree/master/3731-find-missing-elements) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/crimsonredflame/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Dynamic Programming
@@ -199,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/crimsonredflame/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/crimsonredflame/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/crimsonredflame/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/crimsonredflame/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Backtracking
 |  |
 | ------- |
@@ -261,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/crimsonredflame/DSA/tree/master/0135-candy) |
 | [0316-remove-duplicate-letters](https://github.com/crimsonredflame/DSA/tree/master/0316-remove-duplicate-letters) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/crimsonredflame/DSA/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/crimsonredflame/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -271,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0274-h-index](https://github.com/crimsonredflame/DSA/tree/master/0274-h-index) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/crimsonredflame/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/crimsonredflame/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Iterator
 |  |
 | ------- |
