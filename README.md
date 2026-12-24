@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/crimsonredflame/DSA/tree/master/0058-length-of-last-word) |
 | [0257-binary-tree-paths](https://github.com/crimsonredflame/DSA/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/crimsonredflame/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0316-remove-duplicate-letters](https://github.com/crimsonredflame/DSA/tree/master/0316-remove-duplicate-letters) |
