@@ -9,7 +9,5 @@ class Solution(object):
         for i in s :
             if i.isalnum() :
                 check+=i
-        for i in range(len(check)-1//2) :
-            if check[i] != check[len(check)-1-i] :
-                return False
-        return True
+        if check == check[::-1] : return True
+        return False
