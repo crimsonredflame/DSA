@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/crimsonredflame/DSA/tree/master/0027-remove-element) |
 | [0045-jump-game-ii](https://github.com/crimsonredflame/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/crimsonredflame/DSA/tree/master/0055-jump-game) |
+| [0068-text-justification](https://github.com/crimsonredflame/DSA/tree/master/0068-text-justification) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/crimsonredflame/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/crimsonredflame/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/crimsonredflame/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/crimsonredflame/DSA/tree/master/0012-integer-to-roman) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/crimsonredflame/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/crimsonredflame/DSA/tree/master/0058-length-of-last-word) |
+| [0068-text-justification](https://github.com/crimsonredflame/DSA/tree/master/0068-text-justification) |
 | [0125-valid-palindrome](https://github.com/crimsonredflame/DSA/tree/master/0125-valid-palindrome) |
 | [0257-binary-tree-paths](https://github.com/crimsonredflame/DSA/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/crimsonredflame/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0068-text-justification](https://github.com/crimsonredflame/DSA/tree/master/0068-text-justification) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/crimsonredflame/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
 |  |
