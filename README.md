@@ -244,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/crimsonredflame/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/crimsonredflame/DSA/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/crimsonredflame/DSA/tree/master/0278-first-bad-version) |
 | [0792-number-of-matching-subsequences](https://github.com/crimsonredflame/DSA/tree/master/0792-number-of-matching-subsequences) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/crimsonredflame/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Bit Manipulation
@@ -402,4 +403,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0792-number-of-matching-subsequences](https://github.com/crimsonredflame/DSA/tree/master/0792-number-of-matching-subsequences) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/crimsonredflame/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
